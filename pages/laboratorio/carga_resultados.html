@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carga de Resultados</title>
+    <link rel="stylesheet" href="../../css/forms.css">
+</head>
+<body>
+<button class="btn-secondary" onclick="volverAlMenu()">
+    Menú principal
+</button>
+<h2>Ingreso de Resultados de Laboratorio</h2>
+
+<div id="infoOrden"></div>
+
+<form id="formResultado">
+
+    <label>Resultado *</label>
+    <input type="text" id="resultado" required>
+
+    <label>Observaciones</label>
+    <textarea id="observaciones"></textarea>
+
+    <button type="submit">Guardar Resultado</button>
+</form>
+<script src="../../js/core/router.js"></script>
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/laboratorio/laboratorio.js"></script>
+<script src="../../js/core/navegacion.js"></script>
+
+</body>
+</html>

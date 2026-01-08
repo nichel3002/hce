@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Paciente</title>
+    <link rel="stylesheet" href="../../css/forms.css">
+    <link rel="stylesheet" href="../../css/tables.css">
+</head>
+<body>
+<button class="btn-secondary" onclick="volverAlMenu()">
+    Menú principal
+</button>
+<h2>Registro de Paciente</h2>
+
+<form id="formPaciente">
+    <label>Cédula *</label>
+    <input type="text" id="cedula" required>
+
+    <label>Nombres *</label>
+    <input type="text" id="nombres" required>
+
+    <label>Apellidos *</label>
+    <input type="text" id="apellidos" required>
+
+    <label>Fecha de nacimiento *</label>
+    <input type="date" id="fechaNacimiento" required>
+
+    <label>Sexo *</label>
+    <select id="sexo" required>
+        <option value="">Seleccione</option>
+        <option value="F">Femenino</option>
+        <option value="M">Masculino</option>
+    </select>
+
+    <button type="submit">Guardar</button>
+</form>
+
+<hr>
+
+<h3>Pacientes registrados</h3>
+
+<table id="tablaPacientes">
+    <thead>
+        <tr>
+            <th>Cédula</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Fecha Nac.</th>
+            <th>Sexo</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+<script src="../../js/core/router.js"></script>
+<script src="../../js/core/navegacion.js"></script>
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/pacientes/registroPaciente.js" defer></script>
+</body>
+</html>

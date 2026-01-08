@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Consulta de Pacientes</title>
+    <link rel="stylesheet" href="../../css/forms.css">
+    <link rel="stylesheet" href="../../css/tables.css">
+</head>
+<body>
+
+<button class="btn-secondary" onclick="volverAlMenu()">
+    Menú principal
+</button>
+<h2>Consulta de Pacientes</h2>
+
+<label>Buscar por cédula o apellido</label>
+<input type="text" id="busqueda" placeholder="Ingrese cédula o apellido">
+
+<button id="btnBuscar">Buscar</button>
+
+<hr>
+
+<table id="tablaConsulta">
+    <thead>
+        <tr>
+            <th>Cédula</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Fecha Nac.</th>
+            <th>Sexo</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+<script src="../../js/core/router.js"></script>
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/pacientes/consultaPaciente.js"></script>
+<script src="../../js/core/navegacion.js"></script>
+
+</body>
+</html>

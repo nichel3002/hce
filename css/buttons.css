@@ -1,0 +1,12 @@
+.btn-menu {
+    background-color: #2c7be5;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-menu:hover {
+    background-color: #1a5bb8;
+}

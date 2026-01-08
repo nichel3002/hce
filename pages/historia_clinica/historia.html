@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Historia Clínica</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/forms.css">
+</head>
+<body>
+
+<button class="btn-secondary" onclick="volverAlMenu()">Menú principal</button>
+
+<h2>Seleccionar Paciente</h2>
+<table id="tablaPacientes">
+    <thead>
+        <tr>
+            <th>Cédula</th>
+            <th>Nombres</th>
+            <th>Apellidos</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<hr>
+
+<!-- Documento clínico -->
+<div id="historiaDocumento" style="display:none; max-width:800px; margin:auto; padding:20px; border:1px solid #ccc; border-radius:10px; background-color:#fefefe;">
+    <h2>Historia Clínica de <span id="nombrePaciente"></span></h2>
+
+    <div class="historia-seccion">
+        <h3>Motivo de consulta</h3>
+        <p id="motivo"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Antecedentes</h3>
+        <p id="antecedentes"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Antecedentes familiares</h3>
+        <p id="antecedentesFamiliares"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Alergias</h3>
+        <p id="alergias"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Medicación actual</h3>
+        <p id="medicacion"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Signos vitales</h3>
+        <p>TA: <span id="ta"></span></p>
+        <p>FC: <span id="fc"></span></p>
+        <p>Temp: <span id="temp"></span></p>
+        <p>FR: <span id="fr"></span></p>
+        <p>SpO₂: <span id="spo2"></span></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Examen físico</h3>
+        <p id="examenFisico"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Diagnóstico</h3>
+        <p id="diagnostico"></p>
+    </div>
+
+    <div class="historia-seccion">
+        <h3>Plan de tratamiento</h3>
+        <p id="planTratamiento"></p>
+    </div>
+
+    <button class="btn-secondary" id="editarHistoria">Editar / Actualizar</button>
+</div>
+
+<!-- Formulario de edición -->
+<div id="formHistoriaContainer" style="display:none; max-width:800px; margin:auto; padding:20px; border:1px solid #ccc; border-radius:10px; background-color:#fefefe;">
+    <h2>Editar Historia Clínica de <span id="nombrePacienteForm"></span></h2>
+    <form id="formHistoria">
+        <label>Motivo de consulta *</label>
+        <textarea id="inputMotivo" rows="2" required></textarea>
+
+        <label>Antecedentes</label>
+        <textarea id="inputAntecedentes" rows="2"></textarea>
+
+        <label>Antecedentes familiares</label>
+        <textarea id="inputAntecedentesFamiliares" rows="2"></textarea>
+
+        <label>Alergias</label>
+        <textarea id="inputAlergias" rows="1"></textarea>
+
+        <label>Medicación actual</label>
+        <textarea id="inputMedicacion" rows="1"></textarea>
+
+        <h3>Signos vitales</h3>
+        <label>TA *</label>
+        <input type="text" id="inputTA" placeholder="Ej. 120/80" required>
+
+        <label>FC *</label>
+        <input type="text" id="inputFC" placeholder="Ej. 80" required>
+
+        <label>Temp *</label>
+        <input type="text" id="inputTemp" placeholder="Ej. 36.5" required>
+
+        <label>FR *</label>
+        <input type="text" id="inputFR" placeholder="Ej. 16" required>
+
+        <label>SpO₂ *</label>
+        <input type="text" id="inputSpO2" placeholder="Ej. 98%" required>
+
+        <label>Examen físico</label>
+        <textarea id="inputExamenFisico" rows="3"></textarea>
+
+        <label>Diagnóstico *</label>
+        <textarea id="inputDiagnostico" rows="2" required></textarea>
+
+        <label>Plan de tratamiento</label>
+        <textarea id="inputPlanTratamiento" rows="2"></textarea>
+
+        <button type="submit">Guardar / Actualizar</button>
+    </form>
+</div>
+
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/historia/historiaClinica.js"></script>
+<script src="../../js/core/router.js"></script>
+
+</body>
+</html>

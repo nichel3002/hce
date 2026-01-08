@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Orden Médica de Laboratorio</title>
+    <link rel="stylesheet" href="../../css/forms.css">
+    <link rel="stylesheet" href="../../css/tables.css">
+</head>
+<body>
+<button class="btn-secondary" onclick="volverAlMenu()">
+    Menú principal
+</button>
+<h2>Orden Médica de Laboratorio</h2>
+
+<form id="formOrden">
+
+    <label>Paciente *</label>
+    <select id="paciente" required>
+        <option value="">Seleccione paciente</option>
+    </select>
+
+    <label>Examen solicitado *</label>
+    <input type="text" id="examen" placeholder="Ej. Hemograma" required>
+
+    <label>Prioridad *</label>
+    <select id="prioridad" required>
+        <option value="">Seleccione</option>
+        <option value="Rutina">Rutina</option>
+        <option value="Urgente">Urgente</option>
+    </select>
+
+    <button type="submit">Generar Orden</button>
+</form>
+
+<hr>
+
+<h3>Órdenes generadas</h3>
+
+<table id="tablaOrdenes">
+    <thead>
+        <tr>
+            <th>ID Orden</th>
+            <th>Cédula</th>
+            <th>Paciente</th>
+            <th>Examen</th>
+            <th>Prioridad</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+<script src="../../js/core/router.js"></script>
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/historia/ordenMedica.js"></script>
+<script src="../../js/core/navegacion.js"></script>
+
+</body>
+</html>

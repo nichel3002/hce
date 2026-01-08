@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultados de Laboratorio</title>
+    <link rel="stylesheet" href="../../css/tables.css">
+    <link rel="stylesheet" href="../../css/forms.css">
+    <link rel="stylesheet" href="../../css/main.css">
+</head>
+<body>
+<button class="btn-secondary" onclick="volverAlMenu()">
+    Menú principal
+</button>
+
+<script src="../../js/core/router.js"></script>
+
+
+<h2>Resultados de Laboratorio Integrados</h2>
+
+<table id="tablaResultados">
+    <thead>
+        <tr>
+            <th>ID Orden</th>
+            <th>Cédula</th>
+            <th>Paciente</th>
+            <th>Examen</th>
+            <th>Resultado</th>
+            <th>Fecha</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<hr>
+
+<h3>Mensaje HL7 generado</h3>
+<pre id="hl7"></pre>
+
+<script src="../../js/core/navegacion.js"></script>
+<script src="../../js/core/storage.js"></script>
+<script src="../../js/laboratorio/hl7Laboratorio.js"></script>
+<script src="../../js/resultados/resultados.js"></script>
+</body>
+</html>
